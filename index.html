@@ -33,12 +33,17 @@ h2{font:600 13px/1 'Instrument Sans',sans-serif;letter-spacing:.16em;text-transf
 .app{display:flex;flex-direction:column;gap:14px;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:22px;text-decoration:none;color:inherit;transition:border-color .2s,transform .2s}
 .app:hover{border-color:var(--accent);transform:translateY(-2px)}
 .app .head{display:flex;align-items:center;gap:14px}
-.app img,.app .ph{width:64px;height:64px;border-radius:15px;flex:none}
+.app .head img,.app .ph{width:64px;height:64px;border-radius:15px;flex:none}
 .app .ph{display:grid;place-items:center;background:var(--ink);color:var(--paper);font:700 30px 'Source Serif 4',Georgia,serif}
 .app h3{font:700 22px/1.2 'Source Serif 4',Georgia,serif;margin:0}
 .app .kind{font-size:14px;color:var(--muted);margin:2px 0 0}
 .app p{margin:0;min-width:0}
 .app .go{margin-top:auto;font-weight:600;color:var(--accent)}
+.app .links{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.app .badge{line-height:0}
+.app .badge img{width:135px;height:auto;border-radius:0}
+.app .links .go{margin-top:0;text-decoration:none}
+div.app:hover{border-color:var(--rule);transform:none}
 .about p{max-width:62ch;margin:0 0 12px}
 dl{display:grid;grid-template-columns:max-content 1fr;gap:8px 24px;margin:0}
 dt{color:var(--muted)}
@@ -59,11 +64,11 @@ footer{padding-block:28px 48px;font-size:14px;color:var(--muted)}
 <section>
   <h2>Our apps</h2>
   <div class="apps">
-    <a class="app" href="https://playcrozier.com">
+    <div class="app">
       <div class="head"><img src="crozier.png" alt="Crozier app icon"><div><h3>Crozier</h3><p class="kind">Word Solitaire · iPhone and iPad</p></div></div>
       <p>Set out on a pilgrimage through an illuminated age, one hand of letter cards at a time. Spell down the columns and bank your words. Seven days are free, then yours to keep.</p>
-      <span class="go">playcrozier.com →</span>
-    </a>
+      <div class="links"><a class="badge" href="https://apps.apple.com/app/id6841802559"><img src="app-store-badge.svg" width="135" height="45" alt="Download on the App Store"></a><a class="go" href="https://playcrozier.com">playcrozier.com →</a></div>
+    </div>
     <a class="app" href="https://tellbunter.com">
       <div class="head"><img src="bunter.png" alt="Bunter app icon" onerror="this.outerHTML='<div class=&quot;ph&quot; aria-hidden=&quot;true&quot;>B</div>'"><div><h3>Bunter</h3><p class="kind">Artist’s Assistant · iPhone, iPad, and web</p></div></div>
       <p>Bunter helps working artists organize artwork, projects, opportunities, deadlines, and follow-through—so more time can go to the studio. Currently in U.S. artist pilot.</p>
